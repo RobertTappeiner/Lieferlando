@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lieferlando</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="./icon/logo.png">
+    <script src="script.js"></script>
+</head>
+
+<body onload= "render()">
+
+    <div w3-include-html="template/header.html"></div>
+    
+    <div class="maincontent">
+        <div class="content">
+            <img class="content-img" src="./img/pizza.jpg" alt="pasta">
+                <div class="content-text">
+                    <h3>Pizzeria Wiesental <br> Pizza aus dem Holzofen</h3>
+                        <div class="star-top">
+                            <img class="star" src="./icon/star.png" alt="star">
+                            <img class="star" src="./icon/star.png" alt="star">
+                            <img class="star" src="./icon/star.png" alt="star">
+                            <img class="star" src="./icon/star.png" alt="star">
+                            <img class="star" src="./icon/star.png" alt="star">
+                            <p>341 Bewertungen</p>
+                        </div>
+                        <div class="deliever">
+                            <img class="deliever-img" src="./icon/cart.png" alt="cart">
+                            <p>Min. 20,00 €  =</p>
+                            <img class="deliever-img" src="./icon/bike.png" alt="bike">
+                            <p>kostenlos</p>
+                        </div>
+                        <div class="menutwo">
+                            <a href="#pizza-des-tages">
+                                <button>Pizza des Tages</button>
+                            </a>
+                            <a href="#pizza-vegan">
+                                <button>Pizza Vegan</button>
+                            </a>
+                            <button>Pizza Dinkelteig</button>
+                            <button>Pizza Vollkornteig</button>
+                        </div> 
+                </div>
+            <div class="line"></div>
+
+            <div class="pizza" id="pizza-des-tages">
+                <img class="pizza-img" src="./img/pizza01.jpg" alt="Pizza des Tages">
+            </div>
+
+            <div class="menu" id="menu"></div>
+
+            <div class="line"></div>
+
+            <div class="pizza" id="pizza-vegan">
+                <img class="pizza-img" src="./img/pizza02.jpg" alt="Pizza Vegan">
+            </div>
+            <a href="#" class="top">Back to Top &#8593;</a>
+        </div>
+
+        
+
+        <div class="restaurant-Cart hide-cart" id="restaurant-Cart">
+            <div class="shoppingCart">
+                <div class="title-shoppingCart">
+                    <h2>Warenkorb</h2>
+                    <button class="close-button-responsive" onclick="closeCart()">Schließen</button>
+                </div>
+        
+                <div class="food-selection" id="food-selection">
+                </div>
+        
+                <div class="order-costs" id="order-costs">
+                    <div class="order-costs-left">
+                        <p>Zwischensumme</p>
+                        <p>Lieferkosten</p>
+                        <p>Servicegebühr</p>
+                        <p><b>Gesamt</b></p>
+                    </div>
+                    <div class="order-costs-right" id="order-costs">
+                        <p id="subtotal"></p>
+                        <p>Kostenlos</p>
+                        <p>0,99€</p>
+                        <p><b id="total"></b></p>
+                    </div>
+                </div>
+            
+            <div class="line"></div>
+            <div class="emptyCart hide" id="emptyCart">
+                <img class="cart-img" src="./icon/cart.png" alt="pasta">
+                <span>Wähle aus der Speisekarte <br> dein Lieblingsgericht</span>
+            </div>
+
+            <div class="order-button" id="order-button">
+                <button onclick="pay()">Bezahlen</button>
+            </div>
+        </div>
+    </div>
+    
+    <div class="thankYou hide" id="thankYou" onclick="closeThanks()">
+        <p>Danke für deine Bestellung!</p>
+    </div>
+    
+    <div class="order-button-responsive" id="order-button-responsive">
+        <button onclick="openCart()">Warenkorb <b id="total2"></b> </button>
+        
+    </div>
+
+    </div>
+    </div>
+
+
+</body>
+</html>
+
+
+
+        
+
+        
